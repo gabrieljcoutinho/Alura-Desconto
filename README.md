@@ -14,3 +14,4 @@ function calcularDesconto(preco, desconto = 10) {
 
 console.log(calcularDesconto(100, 20));
 console.log(calcularDesconto(100));
+a
